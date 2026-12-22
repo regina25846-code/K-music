@@ -1,0 +1,163 @@
+{
+ "schema": 1,
+ "rev": 2026122201,
+ "updated": "2026-12-22",
+ "radioEnabled": true,
+ "minAppVersion": "2.4.0",
+ "groups": [
+  {
+   "id": "national",
+   "name": "전국·수도권"
+  },
+  {
+   "id": "official",
+   "name": "KBS·MBC 공식 플레이어"
+  },
+  {
+   "id": "traffic",
+   "name": "교통방송 TBN"
+  },
+  {
+   "id": "mbc",
+   "name": "지역 MBC"
+  },
+  {
+   "id": "private",
+   "name": "지역 민영방송"
+  },
+  {
+   "id": "cbs",
+   "name": "지역 CBS"
+  },
+  {
+   "id": "religion",
+   "name": "지역 종교방송"
+  }
+ ],
+ "regions": [
+  {
+   "id": "all",
+   "name": "전국"
+  },
+  {
+   "id": "seoul",
+   "name": "서울·경기·인천"
+  },
+  {
+   "id": "gangwon",
+   "name": "강원"
+  },
+  {
+   "id": "daejeon",
+   "name": "대전·충청"
+  },
+  {
+   "id": "jeonbuk",
+   "name": "전북"
+  },
+  {
+   "id": "gwangju",
+   "name": "광주·전남"
+  },
+  {
+   "id": "daegu",
+   "name": "대구·경북"
+  },
+  {
+   "id": "busan",
+   "name": "부산·울산·경남"
+  },
+  {
+   "id": "jeju",
+   "name": "제주"
+  }
+ ],
+ "channels": [
+  {"id":"cbs-mfm","name":"CBS 음악FM","group":"national","region":"seoul","kind":"hls","urls":["https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8","https://m-aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8"],"enabled":true,"keywords":["939","음악"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-sfm","name":"CBS 표준FM","group":"national","region":"seoul","kind":"hls","urls":["https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8"],"enabled":true,"keywords":["981"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-joy","name":"CBS JOY4U","group":"national","region":"seoul","kind":"hls","urls":["https://m-aac.cbs.co.kr/mweb_cbscmc/_definst_/cbscmc.stream/playlist.m3u8"],"enabled":true,"keywords":["조이"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"ytn","name":"YTN 라디오","group":"national","region":"seoul","kind":"hls","urls":["https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8"],"enabled":true,"keywords":["뉴스"],"home":"https://radio.ytn.co.kr/"},
+  {"id":"ebs-fm","name":"EBS FM","group":"national","region":"seoul","kind":"hls","urls":["http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8","https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8"],"enabled":true,"keywords":["교육","반디"],"home":"https://www.ebs.co.kr/radio/home"},
+  {"id":"tbs-fm","name":"TBS FM","group":"national","region":"seoul","kind":"hls","urls":["https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/chunklist.m3u8"],"enabled":true,"keywords":["서울"],"home":"https://tbs.seoul.kr/"},
+  {"id":"tbs-efm","name":"TBS eFM","group":"national","region":"seoul","kind":"hls","urls":["https://cdnefm.tbs.seoul.kr/tbs/_definst_/tbs_efm_web_360.smil/chunklist.m3u8"],"enabled":true,"keywords":["영어"],"home":"https://tbs.seoul.kr/"},
+  {"id":"gugak","name":"국악방송","group":"national","region":"seoul","kind":"hls","urls":["http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8"],"enabled":true,"keywords":["국악"],"home":"https://www.gugakfm.co.kr/korean-traditional-radio"},
+  {"id":"arirang","name":"아리랑 라디오","group":"national","region":"seoul","kind":"hls","urls":["https://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8","http://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/arirang_3ch_audio/chunklist_b128000.m3u8"],"enabled":true,"keywords":["영어","arirang"],"home":"https://www.arirang.com/radio"},
+  {"id":"bbs","name":"BBS 불교방송","group":"national","region":"seoul","kind":"hls","urls":["https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8"],"enabled":true,"keywords":["불교"],"home":"https://www.bbs.or.kr/"},
+  {"id":"wbs","name":"원음방송 WBS","group":"national","region":"seoul","kind":"mp3","urls":["https://wbsradio.kr/wbs-seoul"],"enabled":true,"keywords":["원불교"],"home":"https://wbsi.kr/onair"},
+  {"id":"kookbang","name":"국방FM","group":"national","region":"seoul","kind":"hls","urls":["http://mediaworks.dema.mil.kr:1935/live_edge/audio.sdp/playlist.m3u8"],"enabled":true,"keywords":["국군"],"home":"https://radio.dema.mil.kr/"},
+  {"id":"febc-seoul","name":"극동방송 서울","group":"national","region":"seoul","kind":"hls","urls":["https://mlive3.febc.net/live5/seoulfm/playlist.m3u8","https://mlive2.febc.net/live/seoulfm/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"tbn-gyeongin","name":"TBN 경인교통방송","group":"traffic","region":"seoul","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","경인"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-busan","name":"TBN 부산교통방송","group":"traffic","region":"busan","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/busan/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","부산"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-daegu","name":"TBN 대구교통방송","group":"traffic","region":"daegu","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/daegu/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","대구"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-gwangju","name":"TBN 광주교통방송","group":"traffic","region":"gwangju","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/gwangju/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","광주"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-daejeon","name":"TBN 대전교통방송","group":"traffic","region":"daejeon","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/daejeon/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","대전"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-gangwon","name":"TBN 강원교통방송","group":"traffic","region":"gangwon","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/gangwon/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","강원"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-jeonbuk","name":"TBN 전북교통방송","group":"traffic","region":"jeonbuk","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/jeonbuk/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","전북"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-ulsan","name":"TBN 울산교통방송","group":"traffic","region":"busan","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","울산"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-gyeongnam","name":"TBN 경남교통방송","group":"traffic","region":"busan","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/gyeongnam/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","경남"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-jeju","name":"TBN 제주교통방송","group":"traffic","region":"jeju","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/jeju/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","제주"],"home":"https://www.tbn.or.kr/"},
+  {"id":"tbn-chungbuk","name":"TBN 충북교통방송","group":"traffic","region":"daejeon","kind":"hls","urls":["http://radio2.tbn.or.kr:1935/chungbuk/myStream/playlist.m3u8"],"enabled":true,"keywords":["교통","충북"],"home":"https://www.tbn.or.kr/"},
+  {"id":"mbc-dg-a","name":"대구MBC 표준FM","group":"mbc","region":"daegu","kind":"hls","urls":["https://5ee1ec6f32118.streamlock.net/amradio/am/playlist.m3u8"],"enabled":true,"keywords":["MBC","대구MBC"],"home":"https://dgmbc.com/"},
+  {"id":"mbc-dg-b","name":"대구MBC FM4U","group":"mbc","region":"daegu","kind":"hls","urls":["https://5ee1ec6f32118.streamlock.net/fmradio/fm/playlist.m3u8"],"enabled":true,"keywords":["MBC","대구MBC"],"home":"https://dgmbc.com/"},
+  {"id":"mbc-us-a","name":"울산MBC 표준FM","group":"mbc","region":"busan","kind":"hls","urls":["https://5ddfd163bd00d.streamlock.net/STDFM/STDFM/playlist.m3u8"],"enabled":true,"keywords":["MBC","울산MBC"]},
+  {"id":"mbc-us-b","name":"울산MBC FM4U","group":"mbc","region":"busan","kind":"hls","urls":["https://5ddfd163bd00d.streamlock.net/FM4U/FM4U/playlist.m3u8"],"enabled":true,"keywords":["MBC","울산MBC"]},
+  {"id":"mbc-dj-a","name":"대전MBC 표준FM","group":"mbc","region":"daejeon","kind":"hls","urls":["https://ns1.tjmbc.co.kr/live_am/live_am.stream/playlist.m3u8"],"enabled":true,"keywords":["MBC","대전MBC"]},
+  {"id":"mbc-dj-b","name":"대전MBC FM4U","group":"mbc","region":"daejeon","kind":"hls","urls":["https://ns1.tjmbc.co.kr/live_fm/live_fm.stream/playlist.m3u8"],"enabled":true,"keywords":["MBC","대전MBC"]},
+  {"id":"mbc-jj-a","name":"제주MBC 표준FM","group":"mbc","region":"jeju","kind":"hls","urls":["https://onairsfm.jejumbc.com/hls/onairsfmjejumbc/index.m3u8"],"enabled":true,"keywords":["MBC","제주MBC"]},
+  {"id":"mbc-jj-b","name":"제주MBC FM4U","group":"mbc","region":"jeju","kind":"hls","urls":["https://onairfm.jejumbc.com/hls/onairfmjejumbc/index.m3u8"],"enabled":true,"keywords":["MBC","제주MBC"]},
+  {"id":"mbc-jn-a","name":"전주MBC 표준FM","group":"mbc","region":"jeonbuk","kind":"hls","urls":["https://live.jmbc.co.kr/live/am_live.m3u8"],"enabled":true,"keywords":["MBC","전주MBC"]},
+  {"id":"mbc-jn-b","name":"전주MBC FM4U","group":"mbc","region":"jeonbuk","kind":"hls","urls":["https://live.jmbc.co.kr/live/fm_live.m3u8"],"enabled":true,"keywords":["MBC","전주MBC"]},
+  {"id":"mbc-cc-a","name":"춘천MBC 표준FM","group":"mbc","region":"gangwon","kind":"hls","urls":["https://stream.chmbc.co.kr/radio1/fm1_aac/playlist.m3u8"],"enabled":true,"keywords":["MBC","춘천MBC"]},
+  {"id":"mbc-cc-b","name":"춘천MBC 음악FM","group":"mbc","region":"gangwon","kind":"hls","urls":["https://stream.chmbc.co.kr/live_radio2/fm1_aac/playlist.m3u8"],"enabled":true,"keywords":["MBC","춘천MBC"]},
+  {"id":"mbc-gn-a","name":"MBC강원영동 표준FM","group":"mbc","region":"gangwon","kind":"hls","urls":["https://vod.mbceg.co.kr:8443/amlive/livestream/playlist.m3u8"],"enabled":true,"keywords":["MBC","MBC강원영동"]},
+  {"id":"mbc-gn-b","name":"MBC강원영동 FM","group":"mbc","region":"gangwon","kind":"hls","urls":["https://vod.mbceg.co.kr:8443/fmlive/livestream/playlist.m3u8"],"enabled":true,"keywords":["MBC","MBC강원영동"]},
+  {"id":"mbc-ph-a","name":"포항MBC 표준FM","group":"mbc","region":"daegu","kind":"hls","urls":["http://stream.yubinet.com:1935/live/_definst_/Radio_Am/playlist.m3u8"],"enabled":true,"keywords":["MBC","포항MBC"]},
+  {"id":"mbc-ph-b","name":"포항MBC FM4U","group":"mbc","region":"daegu","kind":"hls","urls":["http://stream.yubinet.com:1935/live/_definst_/Radio_Fm/playlist.m3u8"],"enabled":true,"keywords":["MBC","포항MBC"]},
+  {"id":"mbc-cb-a","name":"충북MBC 표준FM","group":"mbc","region":"daejeon","kind":"hls","urls":["http://211.33.246.4:32954/radio_stfm/myStream.sdp/playlist.m3u8"],"enabled":true,"keywords":["MBC","충북MBC"]},
+  {"id":"mbc-cb-b","name":"충북MBC FM4U","group":"mbc","region":"daejeon","kind":"hls","urls":["http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8"],"enabled":true,"keywords":["MBC","충북MBC"]},
+  {"id":"mbc-ad-a","name":"안동MBC 표준FM","group":"mbc","region":"daegu","kind":"hls","urls":["https://live.andongmbc.co.kr/live/amlive/playlist.m3u8","http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8"],"enabled":true,"keywords":["MBC","안동MBC"]},
+  {"id":"mbc-ad-b","name":"안동MBC FM4U","group":"mbc","region":"daegu","kind":"hls","urls":["https://live.andongmbc.co.kr/live/fmlive/playlist.m3u8","http://andong.webcasting.co.kr:1935/live/fmlive/playlist.m3u8"],"enabled":true,"keywords":["MBC","안동MBC"]},
+  {"id":"tbc-fm","name":"TBC 대구FM","group":"private","region":"daegu","kind":"hls","urls":["http://203.251.91.122:1935/on-air-Backup/fm/playlist.m3u8"],"enabled":true,"keywords":["대구방송"]},
+  {"id":"ubc-fm","name":"ubc 울산FM","group":"private","region":"busan","kind":"hls","urls":["https://stream.ubc.co.kr/hls/ubcfmstream/index.m3u8"],"enabled":true,"keywords":["울산방송"]},
+  {"id":"jtv-fm","name":"JTV 매직FM","group":"private","region":"jeonbuk","kind":"hls","urls":["https://jtvonair.sbsoft.net/jtv_radio/myStream/playlist.m3u8"],"enabled":true,"keywords":["전주방송"]},
+  {"id":"busan-efm","name":"부산 e FM","group":"private","region":"busan","kind":"hls","urls":["http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8"],"enabled":true,"keywords":["영어","90.5"]},
+  {"id":"cbs-busan981","name":"부산CBS 표준FM","group":"cbs","region":"busan","kind":"hls","urls":["https://m-aac.cbs.co.kr/busan981/_definst_/busan981.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-busan939","name":"부산CBS 음악FM","group":"cbs","region":"busan","kind":"hls","urls":["https://m-aac.cbs.co.kr/busan939/_definst_/busan939.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-daegu","name":"대구CBS 표준FM","group":"cbs","region":"daegu","kind":"hls","urls":["https://m-aac.cbs.co.kr/daegu/_definst_/daegu.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-daegu939","name":"대구CBS 음악FM","group":"cbs","region":"daegu","kind":"hls","urls":["https://m-aac.cbs.co.kr/daegu939/_definst_/daegu939.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-gwangju","name":"광주CBS 표준FM","group":"cbs","region":"gwangju","kind":"hls","urls":["https://m-aac.cbs.co.kr/gwangju/_definst_/gwangju.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-gwangju939","name":"광주CBS 음악FM","group":"cbs","region":"gwangju","kind":"hls","urls":["https://pc-aac.cbs.co.kr/gwangju939/gwangju939.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-daejeon","name":"대전CBS","group":"cbs","region":"daejeon","kind":"hls","urls":["https://m-aac.cbs.co.kr/daejeon/_definst_/daejeon.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-ulsan","name":"울산CBS","group":"cbs","region":"busan","kind":"hls","urls":["https://m-aac.cbs.co.kr/ulsan/_definst_/ulsan.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-cheongju","name":"청주CBS","group":"cbs","region":"daejeon","kind":"hls","urls":["https://m-aac.cbs.co.kr/cheongju/_definst_/cheongju.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-jeonbuk","name":"전북CBS","group":"cbs","region":"jeonbuk","kind":"hls","urls":["https://m-aac.cbs.co.kr/jeonbuk/_definst_/jeonbuk.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-jeonnam","name":"전남CBS","group":"cbs","region":"gwangju","kind":"hls","urls":["https://m-aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-pohang","name":"포항CBS","group":"cbs","region":"daegu","kind":"hls","urls":["https://m-aac.cbs.co.kr/pohang/_definst_/pohang.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-gyeongnam","name":"경남CBS","group":"cbs","region":"busan","kind":"hls","urls":["https://m-aac.cbs.co.kr/gyeongnam/_definst_/gyeongnam.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"cbs-jeju","name":"제주CBS","group":"cbs","region":"jeju","kind":"hls","urls":["https://m-aac.cbs.co.kr/jeju/_definst_/jeju.stream/playlist.m3u8"],"enabled":true,"keywords":["CBS"],"home":"https://www.cbs.co.kr/radio/onair"},
+  {"id":"bbs-gwangju","name":"광주BBS","group":"religion","region":"gwangju","kind":"hls","urls":["http://live.cdn.smilecdn.com:1935/kjbbs1_live/live/playlist.m3u8"],"enabled":true,"keywords":["불교"]},
+  {"id":"pbc-daegu","name":"대구평화방송","group":"religion","region":"daegu","kind":"hls","urls":["http://live.dgcpbc.co.kr/dgcpbclive/livestream/playlist.m3u8"],"enabled":true,"keywords":["천주교","PBC"]},
+  {"id":"febc-jejufm","name":"극동방송 제주","group":"religion","region":"jeju","kind":"hls","urls":["https://mlive3.febc.net/live5/jejufm/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-djlive","name":"극동방송 대전","group":"religion","region":"daejeon","kind":"hls","urls":["https://mlive3.febc.net/live5/djlive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-cwlive","name":"극동방송 창원","group":"religion","region":"busan","kind":"hls","urls":["https://mlive3.febc.net/live5/cwlive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-mplive","name":"극동방송 목포","group":"religion","region":"gwangju","kind":"hls","urls":["https://mlive3.febc.net/live5/mplive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-ydlive","name":"극동방송 영동","group":"religion","region":"gangwon","kind":"hls","urls":["https://mlive3.febc.net/live5/ydlive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-phlive","name":"극동방송 포항","group":"religion","region":"daegu","kind":"hls","urls":["https://mlive3.febc.net/live5/phlive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-uslive","name":"극동방송 울산","group":"religion","region":"busan","kind":"hls","urls":["https://mlive3.febc.net/live5/uslive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-bsfebc","name":"극동방송 부산","group":"religion","region":"busan","kind":"hls","urls":["https://mlive3.febc.net/live5/bsfebc/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-daegulive","name":"극동방송 대구","group":"religion","region":"daegu","kind":"hls","urls":["https://mlive3.febc.net/live5/daegulive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-gjlive","name":"극동방송 광주","group":"religion","region":"gwangju","kind":"hls","urls":["https://mlive3.febc.net/live5/gjlive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-jndblive","name":"극동방송 전남동부","group":"religion","region":"gwangju","kind":"hls","urls":["https://mlive3.febc.net/live/jndblive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"febc-jblive","name":"극동방송 전북","group":"religion","region":"jeonbuk","kind":"hls","urls":["https://mlive3.febc.net/live5/jblive/playlist.m3u8"],"enabled":true,"keywords":["FEBC","기독교"],"home":"https://seoul.febc.net/"},
+  {"id":"kbs-21","name":"KBS 1라디오","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=21"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-22","name":"KBS 2라디오","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=22"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-23","name":"KBS 3라디오","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=23"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-24","name":"KBS 클래식FM","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=24"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-25","name":"KBS 쿨FM","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=25"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-26","name":"KBS 한민족방송","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=26"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"kbs-i92","name":"KBS WORLD Radio","group":"official","region":"all","kind":"official","urls":["https://onair.kbs.co.kr/index.html?sname=onair&stype=live&ch_code=I92"],"enabled":true,"keywords":["KBS"],"home":"https://onair.kbs.co.kr/"},
+  {"id":"mbc-sfm","name":"MBC 표준FM","group":"official","region":"all","kind":"official","urls":["https://miniwebapp.imbc.com/index?channel=sfm"],"enabled":true,"keywords":["MBC","mini"],"home":"https://mini.imbc.com/"},
+  {"id":"mbc-mfm","name":"MBC FM4U","group":"official","region":"all","kind":"official","urls":["https://miniwebapp.imbc.com/index?channel=mfm"],"enabled":true,"keywords":["MBC","mini"],"home":"https://mini.imbc.com/"},
+  {"id":"mbc-chm","name":"MBC 올댓뮤직","group":"official","region":"all","kind":"official","urls":["https://miniwebapp.imbc.com/index?channel=chm"],"enabled":true,"keywords":["MBC","mini"],"home":"https://mini.imbc.com/"}
+ ]
+}
